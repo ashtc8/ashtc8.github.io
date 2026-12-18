@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://hirejosh.org/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Joshua Furman, network engineer, with a diagram of his home lab">
+<meta property="og:image:alt" content="Joshua Furman, network engineering portfolio, with a diagram of his home lab">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -73,6 +73,7 @@
       <p>So this project is less about pushing configs faster and more about making every change carry its own proof: where it came from, what it does to reachability, and how it behaved in a test topology.</p>
 
       <h2 id="how">How a change moves through it</h2>
+      <p>Rendering and the Batfish checks run on every push today. Pulling from my real NetBox, the Containerlab test and the deploy to the switches are written but haven't run yet; the status below tracks them.</p>
       <ol class="flow">
         <li>
           <h3>Model the intent in NetBox</h3>
@@ -88,7 +89,7 @@
         </li>
         <li>
           <h3>Test in a virtual topology</h3>
-          <p>The same intent is rendered for Arista cEOS nodes in a Containerlab copy of the lab, with a test host on every access port. The twin is configured, then checked for forwarding and pinged end to end, so behavior is tested, not just syntax. <span class="tool">Containerlab, cEOS</span></p>
+          <p>The same intent is rendered for Arista cEOS nodes in a Containerlab copy of the lab, with a test host on every access port. Once it runs, the twin is configured, then checked for forwarding and pinged end to end, so behavior is tested, not just syntax. <span class="tool">Containerlab, cEOS</span></p>
         </li>
         <li class="gate">
           <h3>Approve and deploy</h3>
