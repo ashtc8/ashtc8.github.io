@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://hirejosh.org/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Joshua Furman, network engineer, with a diagram of his home lab">
+<meta property="og:image:alt" content="Joshua Furman, network engineering portfolio, with a diagram of his home lab">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -53,7 +53,7 @@
     <header class="resume-head">
       <div>
         <h1 id="resume-name">Joshua Furman</h1>
-        <p class="title">Network Engineer</p>
+        <p class="title">CCNA · CCNA Automation · CompTIA Cloud+</p>
       </div>
       <ul class="resume-contact">
         <li><a href="mailto:josh@hirejosh.org">josh@hirejosh.org</a></li>
@@ -65,7 +65,7 @@
 
     <section aria-labelledby="r-summary">
       <h2 id="r-summary">Summary</h2>
-      <p>Network engineer with a B.S. in Cloud and Network Engineering (Cisco) and eight certifications, including CCNA, CCNA Automation and CompTIA Cloud+. Runs a two-vendor home lab (Juniper and Cisco) with Proxmox and NetBox, and is building a NetBox, Ansible and Batfish change-validation pipeline. Brings ten years of retail operations leadership, currently leading a team of nine. Studying for CCNP Enterprise (ENCOR).</p>
+      <p>Career changer moving into network engineering, with a B.S. in Cloud and Network Engineering (Cisco) and eight certifications, including CCNA, CCNA Automation and CompTIA Cloud+. Runs a two-vendor home lab (Juniper and Cisco) with Proxmox and NetBox, and is building a NetBox, Ansible and Batfish change-validation pipeline. Brings ten years of retail operations leadership, currently leading a team of nine. Studying for CCNP Enterprise (ENCOR).</p>
     </section>
 
     <section aria-labelledby="r-certs">
@@ -86,9 +86,9 @@
       <h2 id="r-skills">Skills</h2>
       <dl class="skills">
         <div><dt>Networking</dt><dd>VLANs and 802.1Q trunking, STP, OSPF, static routing, IPv4/IPv6 addressing, ACLs, NAT, DHCP, wireless fundamentals</dd></div>
-        <div><dt>Platforms</dt><dd>Cisco IOS and IOS-XE, Junos, Arista EOS (cEOS), Linux</dd></div>
+        <div><dt>Platforms</dt><dd>Cisco IOS and IOS-XE, Junos, Linux</dd></div>
         <div><dt>Automation</dt><dd>Python, Ansible, Jinja2, REST APIs, NETCONF/RESTCONF, Git</dd></div>
-        <div><dt>Tools</dt><dd>NetBox, Batfish, Containerlab, Cisco Modeling Labs, Proxmox VE, Docker</dd></div>
+        <div><dt>Tools</dt><dd>NetBox, Batfish, Cisco Modeling Labs, Proxmox VE, Docker, GitHub Actions</dd></div>
         <div><dt>Cloud</dt><dd>Microsoft Azure IaaS, hybrid cloud networking, VPN connectivity</dd></div>
         <div><dt>Operations</dt><dd>Security operations fundamentals, ITIL 4 service management</dd></div>
       </dl>
@@ -107,7 +107,7 @@
         <div class="entry">
           <div class="entry-head"><h3>Change validation pipeline</h3><span class="when">In progress</span></div>
           <ul>
-            <li>Designing a pipeline that renders configs from NetBox with Ansible, checks them with Batfish and tests them in Containerlab before a human approves deployment.</li>
+            <li>Built version 0.1 of a pipeline that renders Junos and IOS VLAN configs from NetBox data with Ansible and blocks faulty changes with Batfish checks on every GitHub push. Containerlab testing and switch deployment are next.</li>
           </ul>
         </div>
         <div class="entry">
